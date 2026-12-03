@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Neon Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:6a00f4,100:00f5d4&height=200&section=header&text=AURORA%20SUITES&fontSize=55&fontColor=00f5d4&fontAlignY=38&desc=Hotel%20Room%20Booking%20%26%20Live%20Countdown%20System&descAlignY=58&descColor=ff007f" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:6a00f4,100:00f5d4&height=200&section=header&text=AURORA%20SUITES&fontSize=55&fontColor=00f5d4&fontAlignY=38&desc=Hotel%20Room%20Booking%20System&descAlignY=58&descColor=ff007f" width="100%" />
 
 <!-- Neon Typing Tagline -->
 <a href="https://github.com/Koerwen-Zullo/Aurora-Suite">
